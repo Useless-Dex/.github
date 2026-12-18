@@ -3,13 +3,20 @@
   <h1>쓸데없도감 · Useless-Dex</h1>
   <p><b>세상 모든 쓸데없음을 수집하다.</b></p>
   <p>일상의 사소한 물건을 찍고, AI로 쓸데없음 지수를 분석하고, 나만의 도감을 완성해 보세요.</p>
-  <p><a href="https://apps.apple.com/kr/app/id6793761731"><img src="https://img.shields.io/badge/App%20Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store에서 다운로드" /></a></p>
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=io.project.uselessdex.androidApp"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play에서 다운로드" /></a>
+    <a href="https://apps.apple.com/kr/app/id6793761731"><img src="https://img.shields.io/badge/App%20Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store에서 다운로드" /></a>
+  </p>
 </div>
 
 ## 🍊 쓸데없도감은 어떤 앱인가요?
 
 책상 위의 클립, 길가의 병뚜껑, 어디선가 발견한 낡은 물건까지.<br />
 평범한 순간 속에서 나만의 수집품을 발견하는 AI 기반 도감 앱입니다.
+
+<div align="center">
+  <img src="assets/app-preview.png" alt="쓸데없도감 앱 화면과 공식 캐릭터" width="680" />
+</div>
 
 | 기능 | 설명 |
 | --- | --- |
